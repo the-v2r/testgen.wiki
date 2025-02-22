@@ -1,0 +1,1 @@
+Related: [Cài đặt và Khởi động](https://github.com/the-v2r/testgen/wiki/C%C3%A0i-%C4%91%E1%BA%B7t-v%C3%A0-kh%E1%BB%9Fi-%C4%91%E1%BB%99ng)
