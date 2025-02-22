@@ -1,0 +1,1 @@
+Fact, mình thích một bạn cùng lớp mình ở THPT Chuyên Bắc Ninh là bạn NTTH:))
